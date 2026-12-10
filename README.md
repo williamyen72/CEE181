@@ -76,7 +76,8 @@ All charts render on HiDPI canvases (`2x` export scale) with built-in PNG downlo
 | Configuration | Penetration | Comm Modes | Levels | Runs / Level | Total Runs |
 | :--- | :---: | :--- | :---: | :---: | :---: |
 | **Human Baseline** | 0% | `baseline` | 1–5 | 15 | 75 |
-| **Mixed / Full CAV** | 50%, 100% | `ideal`, `degraded`, `acc_only` | 1–5 | 15 | 450 |
+| **Mixed CAV** | 50% | `ideal`, `degraded`, `acc_only` | 1–5 | 15 | 225 |
+| **Full CAV** | 100% | `ideal`, `degraded`, `acc_only` | 1–5 | 15 | 225 |
 | **Total** | | | | | **525** |
 
 * **Seed Formula:** `seed = pct_int * 100000 + mode_offset * 30000 + level * 10000 + case_id`
