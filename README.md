@@ -73,7 +73,7 @@ All charts render on HiDPI canvases (`2x` export scale) with built-in PNG downlo
 
 ## 5. Experiment Matrix & Determinism
 
-| Configuration | Penetration | Comm Modes | Levels | Runs / Level | Total Runs |
+| Configuration | Penetration | Communication Modes | Levels | Runs / Level | Total Runs |
 | :--- | :---: | :--- | :---: | :---: | :---: |
 | **Human Baseline** | 0% | `baseline` | 1–5 | 15 | 75 |
 | **Mixed CAV** | 50% | `ideal`, `degraded`, `acc_only` | 1–5 | 15 | 225 |
